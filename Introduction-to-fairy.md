@@ -1,5 +1,10 @@
 ## Introduction - multi-sample coverage problem
 
+<img src="https://github.com/bluenote-1577/fairy/assets/12787948/1dbe6556-cd1d-40d2-860e-b37109fd7476" width="600" />
+
+_(A) Number of bins with contamination/completeness indicated for different environment and n samples. (B) (# fairy bins)/(# bwa bins) for > 50% complete and < 5% contaminated bins._
+
+
 After metagenomic assembly, optimal workflows require aligning **all metagenomic reads** against all assemblies to obtain coverages. Then, metagenome-assembled genomes (MAGs) are generated using a binner like [metabat2](https://bitbucket.org/berkeleylab/metabat). 
 
 Unfortunately, all-to-all alignment of samples to assemblies **is very slow**.
